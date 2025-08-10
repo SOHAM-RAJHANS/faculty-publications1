@@ -9,15 +9,17 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react-dom": "^19.1.1",
-    "react": "^19.1.1",
-    "recharts": "^3.1.2",
-    "react-dropzone": "^14.3.8",
-    "xlsx": "^0.18.5",
+    "docx": "8.5.0",
+    "file-saver": "^2.0.5",
     "framer-motion": "^12.23.12",
-    "docx": "8.5.0"
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-dropzone": "^14.3.8",
+    "recharts": "^3.1.2",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
+    "@types/file-saver": "^2.0.7",
     "@types/node": "^22.14.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.0"
