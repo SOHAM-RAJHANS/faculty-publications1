@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Faculty Publications Summary",
+  "description": "An application to aggregate faculty publications from various sources, view summaries, and export reports in different formats. This app does not use any AI or machine learning features.",
+  "requestFramePermissions": []
+}
